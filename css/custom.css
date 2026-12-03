@@ -20,3 +20,26 @@
     width: 36%;
   }
 }
+
+.cv-awards-table {
+  table-layout: fixed;
+  width: 100%;
+}
+
+.cv-awards-table .cv-award-title {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.cv-awards-table .cv-award-date {
+  width: 12rem;
+  white-space: nowrap;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 639px) {
+  .cv-awards-table .cv-award-date {
+    width: 9rem;
+  }
+}
