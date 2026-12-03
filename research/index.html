@@ -296,142 +296,236 @@ var _hmt = _hmt || [];
   <!-- Content area for Desktop -->
   <div class="lg:ml-80 pt-20 px-4 py-8">
     <div class="container mx-auto px-4 py-8">
-  <h1 class="text-3xl font-bold mb-8 text-base-content">Publications</h1>
+  <div class="mb-10 max-w-3xl">
+    <h1 class="text-4xl font-bold mb-4 text-base-content">Research Experience</h1>
+    <p class="text-base text-base-content opacity-80 leading-relaxed">
+      Selected projects connecting electrochemical materials, physics-informed modeling, machine learning, and laboratory automation.
+    </p>
+  </div>
 
-  <!-- Filters -->
-  <div class="glass-card p-4 mb-8">
-    <div class="flex flex-wrap gap-4 items-center">
-      <!-- Year Filter -->
-      <div class="form-control w-40">
-        <select class="select select-bordered" id="yearFilter" name="yearFilter">
-          <option value="">All Years</option>
-          
-            <option value=""></option>
-          
-        </select>
-      </div>
+  
+    <div class="space-y-8">
+      
+        <article class="card glass rounded-box shadow-lg bg-base-100 text-base-content hover:shadow-xl transition-all duration-300 border border-base-300">
+          <div class="card-body p-6 md:p-8">
+            <div class="flex flex-col gap-5 md:flex-row md:items-start md:justify-between">
+              <div class="flex items-start gap-4 min-w-0">
+                <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary text-primary-content" aria-hidden="true">
+                  <i class="fa-solid fa-wave-square text-xl"></i>
+                </div>
+                <div class="min-w-0">
+                  <h2 class="text-2xl font-bold leading-tight text-base-content">SpectraLoop: Adaptive Operando Raman-Electrochemistry</h2>
+                  <p class="mt-2 text-base font-medium">Hong Yang Group, University of Illinois Urbana-Champaign</p>
+                  <div class="mt-2 flex flex-wrap gap-x-5 gap-y-2 text-sm text-base-content opacity-70">
+                    <span><i class="fa-solid fa-user-gear mr-2" aria-hidden="true"></i>Automation and Machine Learning Lead</span>
+                    <span><i class="fa-solid fa-calendar mr-2" aria-hidden="true"></i>2024 - Present</span>
+                  </div>
+                </div>
+              </div>
 
-      <!-- Category Filter -->
-      <div class="form-control w-48">
-        <select class="select select-bordered" id="categoryFilter" name="categoryFilter">
-          <option value="">All Categories</option>
-          
-        </select>
-      </div>
+              
+                <span class="badge badge-secondary badge-lg whitespace-nowrap">Active</span>
+              
+            </div>
 
-      <!-- Search -->
-      <div class="form-control flex-grow min-w-[200px]">
-        <input type="text" placeholder="Search publications..." class="input input-bordered" id="searchInput" />
-      </div>
+            <div class="mt-6 rounded-box bg-base-200 px-5 py-4">
+              <p class="text-lg font-medium leading-relaxed">An experimental autopilot that helps instruments measure, analyze, decide, and adapt as one connected system.</p>
+            </div>
+
+            <p class="mt-6 text-base leading-relaxed text-base-content opacity-90">SpectraLoop coordinates operando Raman/SERS with electrochemistry to create traceable, closed-loop experiments for materials discovery and selective rare-earth-element identification.</p>
+
+            
+              <ul class="mt-5 space-y-3">
+                
+                  <li class="flex items-start gap-3 text-base leading-relaxed">
+                    <i class="fa-solid fa-circle-check mt-1 text-primary" aria-hidden="true"></i>
+                    <span>Building Python-based control and synchronization for Raman and electrochemical measurements.</span>
+                  </li>
+                
+                  <li class="flex items-start gap-3 text-base leading-relaxed">
+                    <i class="fa-solid fa-circle-check mt-1 text-primary" aria-hidden="true"></i>
+                    <span>Aligning baseline-corrected, denoised, and normalized spectra with electrochemical responses.</span>
+                  </li>
+                
+                  <li class="flex items-start gap-3 text-base leading-relaxed">
+                    <i class="fa-solid fa-circle-check mt-1 text-primary" aria-hidden="true"></i>
+                    <span>Using active learning to adapt potential, scan rate, and Raman timing while translating researcher interviews into technical requirements.</span>
+                  </li>
+                
+              </ul>
+            
+
+            <div class="mt-6 flex flex-wrap items-center justify-between gap-4">
+              
+                <div class="flex flex-wrap gap-2">
+                  
+                    <span class="badge badge-outline">Operando Raman</span>
+                  
+                    <span class="badge badge-outline">Electrochemistry</span>
+                  
+                    <span class="badge badge-outline">Active Learning</span>
+                  
+                    <span class="badge badge-outline">Instrument Automation</span>
+                  
+                </div>
+              
+
+              
+                <a href="https://spectraloop.org/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-solid fa-globe" aria-hidden="true"></i>
+                  Visit SpectraLoop
+                </a>
+              
+            </div>
+          </div>
+        </article>
+      
+        <article class="card glass rounded-box shadow-lg bg-base-100 text-base-content hover:shadow-xl transition-all duration-300 border border-base-300">
+          <div class="card-body p-6 md:p-8">
+            <div class="flex flex-col gap-5 md:flex-row md:items-start md:justify-between">
+              <div class="flex items-start gap-4 min-w-0">
+                <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary text-primary-content" aria-hidden="true">
+                  <i class="fa-solid fa-robot text-xl"></i>
+                </div>
+                <div class="min-w-0">
+                  <h2 class="text-2xl font-bold leading-tight text-base-content">Automated Rotating Disk Electrode Platform</h2>
+                  <p class="mt-2 text-base font-medium">Federal Institute for Materials Research and Testing (BAM), Berlin</p>
+                  <div class="mt-2 flex flex-wrap gap-x-5 gap-y-2 text-sm text-base-content opacity-70">
+                    <span><i class="fa-solid fa-user-gear mr-2" aria-hidden="true"></i>Summer Research Assistant, Division 6.2</span>
+                    <span><i class="fa-solid fa-calendar mr-2" aria-hidden="true"></i>May - August 2026</span>
+                  </div>
+                </div>
+              </div>
+
+              
+                <span class="badge badge-secondary badge-lg whitespace-nowrap">Open Source</span>
+              
+            </div>
+
+            <div class="mt-6 rounded-box bg-base-200 px-5 py-4">
+              <p class="text-lg font-medium leading-relaxed">A robotic lab technician for electrochemistry, coordinating motion, rotation, cell changes, and measurements without losing the experimental thread.</p>
+            </div>
+
+            <p class="mt-6 text-base leading-relaxed text-base-content opacity-90">Developed an autonomous RDE platform for reproducible, high-throughput electrochemical testing across multiple cells and programmable workflows.</p>
+
+            
+              <ul class="mt-5 space-y-3">
+                
+                  <li class="flex items-start gap-3 text-base leading-relaxed">
+                    <i class="fa-solid fa-circle-check mt-1 text-primary" aria-hidden="true"></i>
+                    <span>Integrated motorized positioning, disk rotation, multi-cell operation, and Gamry potentiostat control.</span>
+                  </li>
+                
+                  <li class="flex items-start gap-3 text-base leading-relaxed">
+                    <i class="fa-solid fa-circle-check mt-1 text-primary" aria-hidden="true"></i>
+                    <span>Implemented customizable workflows spanning 10 electrochemical techniques, automated handling, conditioning, and synchronized measurements.</span>
+                  </li>
+                
+                  <li class="flex items-start gap-3 text-base leading-relaxed">
+                    <i class="fa-solid fa-circle-check mt-1 text-primary" aria-hidden="true"></i>
+                    <span>Validated reliable autonomous operation through five sequential replicate experiments and continuous testing.</span>
+                  </li>
+                
+              </ul>
+            
+
+            <div class="mt-6 flex flex-wrap items-center justify-between gap-4">
+              
+                <div class="flex flex-wrap gap-2">
+                  
+                    <span class="badge badge-outline">RDE</span>
+                  
+                    <span class="badge badge-outline">Motion Control</span>
+                  
+                    <span class="badge badge-outline">Gamry</span>
+                  
+                    <span class="badge badge-outline">Reproducibility</span>
+                  
+                </div>
+              
+
+              
+                <a href="https://github.com/ZJYang-96485/RDE" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  View GitHub Repository
+                </a>
+              
+            </div>
+          </div>
+        </article>
+      
+        <article class="card glass rounded-box shadow-lg bg-base-100 text-base-content hover:shadow-xl transition-all duration-300 border border-base-300">
+          <div class="card-body p-6 md:p-8">
+            <div class="flex flex-col gap-5 md:flex-row md:items-start md:justify-between">
+              <div class="flex items-start gap-4 min-w-0">
+                <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary text-primary-content" aria-hidden="true">
+                  <i class="fa-solid fa-atom text-xl"></i>
+                </div>
+                <div class="min-w-0">
+                  <h2 class="text-2xl font-bold leading-tight text-base-content">Physics-Guided Growth of Ultrathin Gold Nanowires</h2>
+                  <p class="mt-2 text-base font-medium">Hong Yang Group, University of Illinois Urbana-Champaign</p>
+                  <div class="mt-2 flex flex-wrap gap-x-5 gap-y-2 text-sm text-base-content opacity-70">
+                    <span><i class="fa-solid fa-user-gear mr-2" aria-hidden="true"></i>Undergraduate Research Assistant</span>
+                    <span><i class="fa-solid fa-calendar mr-2" aria-hidden="true"></i>2024 - Present</span>
+                  </div>
+                </div>
+              </div>
+
+              
+                <span class="badge badge-secondary badge-lg whitespace-nowrap">To be submitted</span>
+              
+            </div>
+
+            <div class="mt-6 rounded-box bg-base-200 px-5 py-4">
+              <p class="text-lg font-medium leading-relaxed">Like reconstructing traffic rules from the shape of a traffic jam, this work uses nanowire length distributions to uncover the hidden kinetics of growth.</p>
+            </div>
+
+            <p class="mt-6 text-base leading-relaxed text-base-content opacity-90">Combined TEM-derived morphology data, statistical analysis, and physics-guided kinetic modeling to explain and control ultrathin Au nanowire synthesis.</p>
+
+            
+              <ul class="mt-5 space-y-3">
+                
+                  <li class="flex items-start gap-3 text-base leading-relaxed">
+                    <i class="fa-solid fa-circle-check mt-1 text-primary" aria-hidden="true"></i>
+                    <span>Automated morphology analysis across temperature, gas-flow, and growth-time conditions.</span>
+                  </li>
+                
+                  <li class="flex items-start gap-3 text-base leading-relaxed">
+                    <i class="fa-solid fa-circle-check mt-1 text-primary" aria-hidden="true"></i>
+                    <span>Quantified propagation, desorption, and active-site deactivation kinetics governing nanowire growth.</span>
+                  </li>
+                
+                  <li class="flex items-start gap-3 text-base leading-relaxed">
+                    <i class="fa-solid fa-circle-check mt-1 text-primary" aria-hidden="true"></i>
+                    <span>Experimentally validated model-predicted synthesis conditions to achieve programmable nanowire growth.</span>
+                  </li>
+                
+              </ul>
+            
+
+            <div class="mt-6 flex flex-wrap items-center justify-between gap-4">
+              
+                <div class="flex flex-wrap gap-2">
+                  
+                    <span class="badge badge-outline">Gold Nanowires</span>
+                  
+                    <span class="badge badge-outline">TEM Analysis</span>
+                  
+                    <span class="badge badge-outline">Growth Kinetics</span>
+                  
+                    <span class="badge badge-outline">Physics-Guided Modeling</span>
+                  
+                </div>
+              
+
+              
+            </div>
+          </div>
+        </article>
+      
     </div>
-  </div>
-
-  <!-- Publications List -->
-  <div id="publicationsList" class="space-y-6">
-    
-      <div class="card glass rounded-box shadow-lg bg-base-100 text-base-content hover:shadow-xl hover:scale-[1.01] transition-all duration-300 border border-base-300 publication-item"
-           data-year=""
-           data-category="">
-        <div class="card-body p-6">
-          <!-- Title and Type Badge -->
-          <div class="flex flex-col md:flex-row md:items-start md:justify-between mb-2">
-            <h2 class="card-title text-xl font-bold text-primary leading-tight flex-1 mb-1 md:mb-0">
-              
-            </h2>
-            <div class="flex items-center gap-2 mt-1 md:mt-0">
-              
-              
-            </div>
-          </div>
-  
-          <!-- Authors and Metadata -->
-          <div class="mb-4">
-            
-            
-            <div class="flex flex-wrap items-center gap-4 text-sm text-base-content/70">
-              
-              
-              
-            </div>
-            
-            <!-- Tags -->
-            
-          </div>
-  
-          <!-- Abstract -->
-          
-  
-          <!-- Action Buttons -->
-          <div class="card-actions justify-start">
-            
-            
-            
-            
-          </div>
-        </div>
-      </div>
-    
-  </div>
   
 </div>
-
-<script>
-  const yearFilter = document.getElementById('yearFilter');
-  const categoryFilter = document.getElementById('categoryFilter');
-  const searchInput = document.getElementById('searchInput');
-  const publications = document.querySelectorAll('.publication-item');
-
-  function filterPublications() {
-    const yearVal = yearFilter.value;
-    const categoryVal = categoryFilter.value.toLowerCase();
-    const searchVal = searchInput.value.toLowerCase();
-    
-    let visibleCount = 0;
-
-    publications.forEach(pub => {
-      const pubYear = pub.getAttribute('data-year');
-      const pubCategory = pub.getAttribute('data-category') || '';
-      const titleElement = pub.querySelector('.card-title');
-      const authorsElement = pub.querySelector('p.text-base');
-      
-      const title = titleElement ? titleElement.textContent.toLowerCase() : '';
-      const authors = authorsElement ? authorsElement.textContent.toLowerCase() : '';
-      const venue = pub.querySelector('em') ? pub.querySelector('em').textContent.toLowerCase() : '';
-      const abstract = pub.querySelector('.prose p') ? pub.querySelector('.prose p').textContent.toLowerCase() : '';
-
-      const matchesYear = !yearVal || pubYear === yearVal;
-      const matchesCategory = !categoryVal || pubCategory.toLowerCase().includes(categoryVal);
-      const matchesSearch = !searchVal || 
-                           title.includes(searchVal) || 
-                           authors.includes(searchVal) ||
-                           venue.includes(searchVal) ||
-                           abstract.includes(searchVal);
-
-      if (matchesYear && matchesCategory && matchesSearch) {
-        pub.style.display = 'block';
-        visibleCount++;
-      } else {
-        pub.style.display = 'none';
-      }
-    });
-    
-    // Update results count (if you want to add this)
-    updateResultsCount(visibleCount, searchVal, yearVal, categoryVal);
-  }
-  
-  function updateResultsCount(count, search, year, category) {
-    // You can add a results counter element if needed
-    const filters = [search, year, category].filter(Boolean);
-    console.log(`Showing ${count} publications${filters.length ? ' (filtered)' : ''}`);
-  }
-
-  yearFilter.addEventListener('change', filterPublications);
-  categoryFilter.addEventListener('change', filterPublications);
-  searchInput.addEventListener('input', filterPublications);
-
-  // 初始化显示全部
-  filterPublications();
-</script>
 
   </div>
 
