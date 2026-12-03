@@ -31,7 +31,7 @@
 
 <!-- Tailwind CSS -->
 <link rel="stylesheet" href="/css/style.css">
-<link rel="stylesheet" href="/css/custom.css">
+<link rel="stylesheet" href="/css/custom.css?v=20261203c">
 
 <!-- Theme Change Script -->
 <script src="https://cdn.jsdelivr.net/npm/theme-change@2.0.2/index.js"></script>
@@ -567,23 +567,27 @@ var _hmt = _hmt || [];
   <section class="mb-8" id="languages">
     <h2 class="text-2xl font-bold mb-4 text-base-content">Languages</h2>
     <div class="card glass rounded-box shadow-lg bg-base-100 text-base-content hover:shadow-xl transition-all duration-300">
-      <div class="cv-languages-grid">
-        
-          <div class="cv-language-item">
-            <h3 class="text-base font-semibold text-base-content">English</h3>
-            <p class="cv-language-level text-sm text-base-content/70">Professional and Bilingual Proficiency</p>
-          </div>
-        
-          <div class="cv-language-item">
-            <h3 class="text-base font-semibold text-base-content">Mandarin</h3>
-            <p class="cv-language-level text-sm text-base-content/70">Native</p>
-          </div>
-        
-          <div class="cv-language-item">
-            <h3 class="text-base font-semibold text-base-content">German</h3>
-            <p class="cv-language-level text-sm text-base-content/70">Elementary</p>
-          </div>
-        
+      <div class="overflow-hidden">
+        <table class="table w-full text-base cv-languages-table">
+          <tbody>
+            
+              <tr class="">
+                <th scope="row" class="cv-language-name px-4 py-4 text-left text-base font-semibold text-base-content">English</th>
+                <td class="cv-language-level px-4 py-4 text-base text-base-content/80">Professional and Bilingual Proficiency</td>
+              </tr>
+            
+              <tr class="border-t border-base-300">
+                <th scope="row" class="cv-language-name px-4 py-4 text-left text-base font-semibold text-base-content">Mandarin</th>
+                <td class="cv-language-level px-4 py-4 text-base text-base-content/80">Native</td>
+              </tr>
+            
+              <tr class="border-t border-base-300">
+                <th scope="row" class="cv-language-name px-4 py-4 text-left text-base font-semibold text-base-content">German</th>
+                <td class="cv-language-level px-4 py-4 text-base text-base-content/80">Elementary</td>
+              </tr>
+            
+          </tbody>
+        </table>
       </div>
     </div>
   </section>
@@ -596,11 +600,11 @@ var _hmt = _hmt || [];
     <div class="grid gap-6">
       
         <div class="card glass rounded-box shadow-lg bg-base-100 text-base-content hover:shadow-xl transition-all duration-300">
-          <div class="card-body p-6">
+          <div class="card-body p-4">
             <div class="cv-teaching-header">
               <div>
-                <h3 class="text-xl font-bold text-base-content">Undergraduate Teaching Assistant</h3>
-                <p class="text-base font-medium opacity-80">University of Illinois Urbana-Champaign</p>
+                <h3 class="text-base font-semibold text-base-content">Undergraduate Teaching Assistant</h3>
+                <p class="text-sm font-medium text-base-content/70">University of Illinois Urbana-Champaign</p>
               </div>
               <p class="cv-teaching-period">February 2026 - Present</p>
             </div>
