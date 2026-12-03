@@ -1,0 +1,22 @@
+.cv-skills-table {
+  table-layout: fixed;
+  width: 100%;
+}
+
+.cv-skills-table .cv-skills-category {
+  width: 25%;
+  background-color: var(--color-base-200);
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.cv-skills-table .cv-skills-list {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 639px) {
+  .cv-skills-table .cv-skills-category {
+    width: 36%;
+  }
+}
