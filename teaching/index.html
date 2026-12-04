@@ -31,7 +31,7 @@
 
 <!-- Tailwind CSS -->
 <link rel="stylesheet" href="/css/style.css">
-<link rel="stylesheet" href="/css/custom.css?v=20261203d">
+<link rel="stylesheet" href="/css/custom.css?v=20261203e">
 
 <!-- Theme Change Script -->
 <script src="https://cdn.jsdelivr.net/npm/theme-change@2.0.2/index.js"></script>
@@ -302,129 +302,38 @@ var _hmt = _hmt || [];
     <div class="mb-8 p-6 rounded-2xl bg-base-200 shadow">
       <h2 class="text-2xl font-bold mb-3">Teaching Philosophy</h2>
       <div class="prose max-w-none">
-        <p>My teaching philosophy is student-centered, patient, and problem-solving focused. I aim to help students build confidence by encouraging structured reasoning, asking guiding questions, and challenging them to connect concepts with practical engineering problems.</p>
+        <p>I believe rigor and accessibility strengthen one another. I set high expectations while creating clear pathways from physical intuition and governing assumptions to independent reasoning. Through guiding questions and attentive listening, I help students question, verify, and apply ideas for themselves.</p>
 
       </div>
     </div>
   
-  <!-- Filters -->
-  <div class="glass-card p-4 mb-8">
-    <div class="flex flex-wrap gap-4 items-center">
-      <!-- Type Filter -->
-      <div class="form-control w-48">
-        <select class="select select-bordered" id="typeFilter" name="typeFilter">
-          <option value="">All Types</option>
-          
-            <option value="teaching assistant">Teaching Assistant</option>
-          
-        </select>
-      </div>
-
-      <!-- Year Filter -->
-      <div class="form-control w-40">
-        <select class="select select-bordered" id="yearFilter" name="yearFilter">
-          <option value="">All Years</option>
-          
-            <option value=""></option>
-          
-        </select>
-      </div>
-
-      <!-- Search -->
-      <div class="form-control flex-grow min-w-[200px]">
-        <input type="text" placeholder="Search talks..." class="input input-bordered" id="searchInput" />
-      </div>
-    </div>
-  </div>
-
-  <!-- Talks List -->
-  <div class="grid gap-6" id="talksList">
+  <div class="grid gap-6">
     
-      <div class="card glass rounded-box shadow-lg bg-base-100 text-base-content hover:shadow-xl hover:scale-[1.02] transition-all duration-300 border border-base-300 talk-item"
-           data-type="teaching assistant"
-           data-year="">
+      <div class="card glass rounded-box shadow-lg bg-base-100 text-base-content hover:shadow-xl transition-all duration-300 border border-base-300">
         <div class="card-body p-6">
-          <!-- Header with Type Badge -->
-          <div class="flex flex-col md:flex-row md:items-start md:justify-between mb-4">
-            <div class="flex-1">
-              <h2 class="card-title text-xl font-bold text-primary mb-2 leading-tight">MSE 206: Mechanics for MatSE</h2>
-              <div class="flex flex-col sm:flex-row sm:items-center gap-2 text-base-content/70">
-                <i class="fa-solid fa-building w-4 h-4 mr-1"></i>
-                <span class="font-medium">MatSE Core</span>
-                <span class="hidden sm:inline">•</span>
-                <i class="fa-solid fa-calendar-week w-4 h-4 mr-1"></i>
-                <span>February 2026 -- May 2026</span>
-                <span class="hidden sm:inline">•</span>
-                <span class="flex items-center">
-                  <i class="fa-solid fa-location-dot w-2 h-4 mr-1"></i>
-                  UIUC | Instructor: Prof. Wenjie Zhou | Class Size: 99
-                </span>
-              </div>
+          <div class="mb-4">
+            <h2 class="card-title text-xl font-bold text-base-content mb-3 leading-tight">MSE 206: Mechanics for MatSE</h2>
+            <div class="flex flex-wrap items-center gap-4 text-sm text-base-content/70">
+              <span><strong class="text-base-content">Instructor:</strong> Prof. Wenjie Zhou</span>
+              <span><strong class="text-base-content">Class size:</strong> 99</span>
             </div>
-            
-              <div class="badge badge-secondary badge-lg mt-2 md:mt-0">
-                Teaching Assistant
-              </div>
-            
           </div>
 
-          <!-- Description -->
           
-            <div class="prose max-w-none mb-4 text-base-content/80">
-              <p><ul>
-  <li>Led problem-solving discussion sections for MSE 206, helping students translate lecture concepts into structured solution strategies.</li>
-  <li>Guided students through stress, strain, torsion, bending, beam deflection, and failure-analysis problems.</li>
-  <li>Emphasized free-body diagrams, governing assumptions, constitutive relations, equilibrium equations, and interpretation of results in a materials context.</li>
-  <li>Supported students through office hours, report grading, Campuswire questions, PrairieLearn debugging, and Canvas course-material organization.</li>
+            <div class="prose max-w-none text-base-content/80">
+              <ul class="teaching-work-list">
+  <li>Led three discussion sections, helping 99 students turn mechanics concepts into structured solution strategies.</li>
+  <li>Built from physical intuition and governing assumptions, using targeted hints to strengthen independent reasoning.</li>
+  <li>Created computational visualizations and review materials that connected formulas to recurring mechanics patterns.</li>
 </ul>
-</p>
-            </div>
-          
 
-          <!-- Action Links -->
+            </div>
           
         </div>
       </div>
     
   </div>
 </div>
-
-<script>
-  const typeFilter = document.getElementById('typeFilter');
-  const yearFilter = document.getElementById('yearFilter');
-  const searchInput = document.getElementById('searchInput');
-  const talks = document.querySelectorAll('.talk-item');
-
-  function filterTalks() {
-    const typeVal = typeFilter.value.toLowerCase();
-    const yearVal = yearFilter.value;
-    const searchVal = searchInput.value.toLowerCase();
-
-    talks.forEach(talk => {
-      const talkType = talk.getAttribute('data-type').toLowerCase();
-      const talkYear = talk.getAttribute('data-year');
-      const title = talk.querySelector('.card-title').textContent.toLowerCase();
-      const venue = talk.querySelector('p').textContent.toLowerCase();
-
-      const matchesType = !typeVal || talkType === typeVal;
-      const matchesYear = !yearVal || talkYear === yearVal;
-      const matchesSearch = !searchVal || title.includes(searchVal) || venue.includes(searchVal);
-
-      if (matchesType && matchesYear && matchesSearch) {
-        talk.classList.remove('hidden');
-      } else {
-        talk.classList.add('hidden');
-      }
-    });
-  }
-
-  typeFilter.addEventListener('change', filterTalks);
-  yearFilter.addEventListener('change', filterTalks);
-  searchInput.addEventListener('input', filterTalks);
-
-  // 初始化显示全部
-  filterTalks();
-</script>
 
   </div>
 
