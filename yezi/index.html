@@ -32,7 +32,7 @@
 
 <!-- Tailwind CSS -->
 <link rel="stylesheet" href="/css/style.css">
-<link rel="stylesheet" href="/css/custom.css?v=20261203f">
+<link rel="stylesheet" href="/css/custom.css?v=20261203g">
 
 <!-- Theme Change Script -->
 <script src="https://cdn.jsdelivr.net/npm/theme-change@2.0.2/index.js"></script>
@@ -309,52 +309,105 @@ var _hmt = _hmt || [];
 
   <!-- Content area for Desktop -->
   <div class="lg:ml-80 pt-20 px-4 py-8">
-    <div class="container mx-auto px-4 py-8">
-  <h1 class="text-4xl font-bold mb-8">Yezi!</h1>
+    
 
-  
-
-  <div class="max-w-4xl mx-auto">
-    <div class="card glass rounded-box shadow-lg p-6 mb-8">
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-        <div>
-          <h2 class="text-2xl font-bold mb-4">Yezi</h2>
-
-          <p class="text-lg leading-relaxed mb-4">
-            Yezi is my cat, emotional-support collaborator, and unofficial research-life supervisor.
-          </p>
-
-          <p class="leading-relaxed">
-            Main responsibilities include monitoring productivity, interrupting long coding sessions, and reminding me that research-life balance matters.
-          </p>
-        </div>
-
-        <div>
-          <img 
-            src="/Eat%20by%20Yezi." 
-            alt="Yezi" 
-            class="rounded-2xl shadow-lg w-full object-cover"
+<div class="container mx-auto px-4 py-8">
+  <main class="yezi-shell">
+    <section class="yezi-hero-card" aria-labelledby="yezi-title">
+      <div class="yezi-hero-copy">
+        <div class="yezi-role">
+          <img
+            src="/images/yezi-favicon.png"
+            alt=""
+            class="yezi-role-icon"
+            aria-hidden="true"
           >
+          <span>Chief Morale Officer</span>
         </div>
+
+        <h1 id="yezi-title" class="yezi-title">Meet Yezi</h1>
+
+        <p class="yezi-lede">
+          Yezi (椰子, ‘coconut’ in Chinese) is my cat, emotional-support collaborator, and the fluffiest member of my research team.
+        </p>
+
+        <p class="yezi-note">
+          Her methods are simple but effective: inspect the workspace, interrupt any session that runs too long, and schedule naps with absolute confidence.
+        </p>
+
+        
+          <div class="yezi-tags" aria-label="Yezi's specialties">
+            
+              <span>Keyboard quality control</span>
+            
+              <span>Mandatory research breaks</span>
+            
+              <span>Expert-level napping</span>
+            
+          </div>
+        
       </div>
-    </div>
+
+      <figure class="yezi-hero-photo">
+        <img
+          src="/images/yezi/yezi-overseer.jpg"
+          alt="Yezi watching attentively from the top of her enclosure"
+        >
+        <figcaption>Current status: monitoring everything.</figcaption>
+      </figure>
+    </section>
 
     
-      <div class="card bg-base-100 shadow-lg p-6">
-        <h2 class="text-2xl font-bold mb-4">Fun Facts</h2>
-        <ul class="list-disc list-inside space-y-2">
+      <section class="yezi-gallery-section" aria-labelledby="yezi-gallery-title">
+        <div class="yezi-section-heading">
+          <h2 id="yezi-gallery-title">Yezi’s Field Notes</h2>
+          <p>A few field notes from Yezi’s ongoing study of curtains, cables, comfortable surfaces, and human productivity.</p>
+        </div>
+
+        <div class="yezi-gallery">
           
-            <li>Expert in keyboard supervision.</li>
+            <figure class="yezi-gallery-item yezi-photo-wide">
+              <img
+                src="/images/yezi/yezi-kitten-bed.jpg"
+                alt="Yezi as a kitten resting on a gray bed"
+                loading="lazy"
+              >
+              <figcaption>Early-career researcher, already asking big questions.</figcaption>
+            </figure>
           
-            <li>Enjoys appearing during research and coding sessions.</li>
+            <figure class="yezi-gallery-item yezi-photo-square">
+              <img
+                src="/images/yezi/yezi-curtain.jpg"
+                alt="Yezi peeking out beside a curtain"
+                loading="lazy"
+              >
+              <figcaption>Curtain reconnaissance in progress.</figcaption>
+            </figure>
           
-            <li>Strong supporter of work-life balance.</li>
+            <figure class="yezi-gallery-item yezi-photo-tall yezi-photo-floor">
+              <img
+                src="/images/yezi/yezi-floor.jpg"
+                alt="Yezi lying on her back on a wooden floor"
+                loading="lazy"
+              >
+              <figcaption>A highly reproducible floor experiment.</figcaption>
+            </figure>
           
-        </ul>
-      </div>
+            <figure class="yezi-gallery-item yezi-photo-tall yezi-photo-cable">
+              <img
+                src="/images/yezi/yezi-cable-inspector.jpg"
+                alt="Yezi sitting beneath a cable and inspecting it"
+                loading="lazy"
+              >
+              <figcaption>Cable inspection, conducted without prior approval.</figcaption>
+            </figure>
+          
+        </div>
+      </section>
     
-  </div>
+  </main>
 </div>
+
   </div>
 
   <!-- Fixed top navbar for desktop -->

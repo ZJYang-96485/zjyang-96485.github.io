@@ -10,6 +10,298 @@
   object-fit: contain;
 }
 
+.yezi-shell {
+  max-width: 76rem;
+  margin-inline: auto;
+}
+
+.yezi-hero-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(20rem, 0.95fr);
+  align-items: stretch;
+  overflow: hidden;
+  border: 1px solid var(--color-base-300);
+  border-radius: 1.75rem;
+  background:
+    radial-gradient(circle at 12% 12%, rgb(251 191 36 / 0.16), transparent 34%),
+    radial-gradient(circle at 92% 86%, rgb(244 114 182 / 0.10), transparent 36%),
+    var(--color-base-100);
+  box-shadow: 0 1.25rem 3rem rgb(15 23 42 / 0.10);
+}
+
+.yezi-hero-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(2rem, 5vw, 4.5rem);
+}
+
+.yezi-role {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+  color: color-mix(in oklab, var(--color-base-content) 72%, transparent);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.yezi-role-icon {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 0.875rem;
+  object-fit: cover;
+  box-shadow: 0 0.5rem 1.25rem rgb(15 23 42 / 0.12);
+}
+
+.yezi-title {
+  margin: 0;
+  color: var(--color-base-content);
+  font-size: clamp(3rem, 7vw, 5.75rem);
+  font-weight: 800;
+  letter-spacing: -0.055em;
+  line-height: 0.95;
+}
+
+.yezi-lede {
+  max-width: 38rem;
+  margin: 1.75rem 0 0;
+  color: var(--color-base-content);
+  font-size: clamp(1.125rem, 2vw, 1.45rem);
+  font-weight: 600;
+  line-height: 1.55;
+}
+
+.yezi-note {
+  max-width: 38rem;
+  margin: 1rem 0 0;
+  color: color-mix(in oklab, var(--color-base-content) 72%, transparent);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.yezi-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+  margin-top: 1.75rem;
+}
+
+.yezi-tags span {
+  padding: 0.55rem 0.85rem;
+  border: 1px solid color-mix(in oklab, var(--color-base-content) 14%, transparent);
+  border-radius: 999px;
+  background: color-mix(in oklab, var(--color-base-100) 82%, transparent);
+  color: color-mix(in oklab, var(--color-base-content) 82%, transparent);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.yezi-hero-photo {
+  position: relative;
+  min-height: 34rem;
+  margin: 0;
+  overflow: hidden;
+  background: var(--color-base-200);
+}
+
+.yezi-hero-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 60%;
+}
+
+.yezi-hero-photo::after,
+.yezi-gallery-item::after {
+  position: absolute;
+  inset: auto 0 0;
+  height: 42%;
+  background: linear-gradient(to top, rgb(15 23 42 / 0.76), transparent);
+  content: "";
+  pointer-events: none;
+}
+
+.yezi-hero-photo figcaption,
+.yezi-gallery-item figcaption {
+  position: absolute;
+  z-index: 1;
+  right: 1.25rem;
+  bottom: 1.1rem;
+  left: 1.25rem;
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-shadow: 0 1px 0.5rem rgb(15 23 42 / 0.42);
+}
+
+.yezi-gallery-section {
+  padding-top: clamp(3.5rem, 7vw, 6rem);
+}
+
+.yezi-section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.yezi-section-heading h2 {
+  margin: 0;
+  color: var(--color-base-content);
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1;
+}
+
+.yezi-section-heading p {
+  max-width: 38rem;
+  margin: 0;
+  color: color-mix(in oklab, var(--color-base-content) 68%, transparent);
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: right;
+}
+
+.yezi-gallery {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-auto-rows: 7rem;
+  gap: 1rem;
+}
+
+.yezi-gallery-item {
+  position: relative;
+  min-height: 0;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 1.5rem;
+  background: var(--color-base-200);
+  box-shadow: 0 1rem 2.5rem rgb(15 23 42 / 0.10);
+}
+
+.yezi-gallery-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 500ms ease;
+}
+
+.yezi-gallery-item:hover img {
+  transform: scale(1.025);
+}
+
+.yezi-photo-wide {
+  grid-column: span 8;
+  grid-row: span 3;
+}
+
+.yezi-photo-square {
+  grid-column: span 4;
+  grid-row: span 3;
+}
+
+.yezi-photo-tall {
+  grid-column: span 6;
+  grid-row: span 4;
+}
+
+.yezi-photo-floor img {
+  object-position: center 42%;
+}
+
+.yezi-photo-cable img {
+  object-position: center 48%;
+}
+
+@media (max-width: 900px) {
+  .yezi-hero-card {
+    grid-template-columns: 1fr;
+  }
+
+  .yezi-hero-photo {
+    min-height: 32rem;
+  }
+
+  .yezi-section-heading {
+    display: block;
+  }
+
+  .yezi-section-heading p {
+    margin-top: 0.75rem;
+    text-align: left;
+  }
+
+  .yezi-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 10rem;
+  }
+
+  .yezi-photo-wide {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+
+  .yezi-photo-square {
+    grid-column: span 1;
+    grid-row: span 2;
+  }
+
+  .yezi-photo-floor {
+    grid-column: span 1;
+    grid-row: span 2;
+  }
+
+  .yezi-photo-cable {
+    grid-column: span 2;
+    grid-row: span 3;
+  }
+}
+
+@media (max-width: 560px) {
+  .yezi-hero-card,
+  .yezi-gallery-item {
+    border-radius: 1.25rem;
+  }
+
+  .yezi-hero-copy {
+    padding: 1.75rem;
+  }
+
+  .yezi-hero-photo {
+    min-height: 27rem;
+  }
+
+  .yezi-gallery {
+    display: block;
+  }
+
+  .yezi-gallery-item {
+    margin-top: 1rem;
+  }
+
+  .yezi-photo-wide {
+    aspect-ratio: 16 / 9;
+  }
+
+  .yezi-photo-square {
+    aspect-ratio: 1;
+  }
+
+  .yezi-photo-tall {
+    aspect-ratio: 3 / 4;
+  }
+}
+
 .cv-skills-table {
   table-layout: fixed;
   width: 100%;
